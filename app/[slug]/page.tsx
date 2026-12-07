@@ -10,6 +10,8 @@ import ProductExtras from "../../components/ProductExtras";
 import ViewTracker from "../../components/ViewTracker";
 import { getSeoPage, seoPages } from "../../lib/seoPages";
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return seoPages.map(({ slug }) => ({ slug }));
 }
