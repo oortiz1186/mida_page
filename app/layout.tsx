@@ -33,7 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     name: infoEmpresa.nombre,
     url: infoEmpresa.dominio,
     logo: `${infoEmpresa.dominio}/logo/Logotipo-mida-azul.svg`,
-    telephone: `+${infoEmpresa.whatsappNumero}`,
+    telephone: `+52${infoEmpresa.telefonoEnlace}`,
     email: infoEmpresa.correoContacto,
     description: "MIDA es distribuidor de CONTPAQi en León, Guanajuato. Ofrece venta y renovación de licencias CONTPAQi, soporte técnico, implementación, configuración, capacitación, consultoría SQL Server, servidores y soluciones de tecnología para empresas en León y el Bajío.",
     address: {
@@ -51,12 +51,48 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       closes: "18:00",
     },
     areaServed: ["León, Guanajuato", "Bajío, México"],
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer service",
+      telephone: `+52${infoEmpresa.telefonoEnlace}`,
+      email: infoEmpresa.correoContacto,
+      url: `${infoEmpresa.dominio}/contacto`,
+      availableLanguage: "es",
+    },
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Servicios de MIDA",
+      itemListElement: [
+        "distribuidor-contpaqi-leon",
+        "renovacion-contpaqi",
+        "soporte-contpaqi-leon",
+        "instalacion-contpaqi",
+        "migracion-contpaqi",
+        "servidores-contpaqi",
+        "optimizacion-sql",
+        "polizas-soporte-ti",
+        "cursos-contpaqi",
+      ].map((slug) => ({
+        "@type": "Offer",
+        itemOffered: { "@id": `${infoEmpresa.dominio}/${slug}#service` },
+      })),
+    },
+  };
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${infoEmpresa.dominio}/#website`,
+    url: infoEmpresa.dominio,
+    name: infoEmpresa.nombre,
+    inLanguage: "es-MX",
+    publisher: { "@id": jsonLd["@id"] },
   };
 
   return (
     <html lang="es" className={inter.variable}>
       <head>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }} />
         <script
           dangerouslySetInnerHTML={{
             __html: `
