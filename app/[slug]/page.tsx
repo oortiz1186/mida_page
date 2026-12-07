@@ -41,11 +41,21 @@ export default async function SeoLanding({ params }: { params: Promise<{ slug: s
     areaServed: ["León, Guanajuato", "Bajío, México"],
     description: page.description,
     url: `https://mida.mx/${page.slug}`,
-    serviceType: page.productPage ? "Implementación, capacitación y soporte de software CONTPAQi" : page.eyebrow,
+    serviceType: page.productPage ? `Licenciamiento, implementación y soporte de ${page.h1}` : page.eyebrow,
     availableChannel: {
       "@type": "ServiceChannel",
       serviceUrl: `https://mida.mx/contacto?interes=${encodeURIComponent(page.h1)}`,
     },
+  };
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Inicio", item: "https://mida.mx/" },
+      ...(page.productPage ? [{ "@type": "ListItem", position: 2, name: "Sistemas CONTPAQi", item: "https://mida.mx/contpaqi" }] : []),
+      { "@type": "ListItem", position: page.productPage ? 3 : 2, name: page.h1, item: `https://mida.mx/${page.slug}` },
+    ],
   };
 
   const demoHref = page.productPage ? "#cotizacion" : `/contacto?interes=${encodeURIComponent(page.h1)}&accion=demostracion`;
@@ -56,6 +66,7 @@ export default async function SeoLanding({ params }: { params: Promise<{ slug: s
       <Navbar />
       {page.productPage && <ViewTracker eventName="view_product" params={{ product: page.h1 }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
 
       <section className="pt-36 pb-20 bg-gradient-to-br from-mida-deep via-mida-deep to-mida-primary text-white px-6 relative overflow-hidden">
         <div className="max-w-5xl mx-auto grid md:grid-cols-[1fr_280px] gap-10 items-center">
