@@ -1,6 +1,6 @@
 # MIDA Tech Consulting
 
-MIDA ofrece soluciones CONTPAQi, consultoría TI, soporte, SQL, servidores, infraestructura, capacitación e integraciones para empresas en León y el Bajío.
+> MIDA Tech Consulting es distribuidor de CONTPAQi en León, Guanajuato, México. Ofrece venta y renovación de licencias, implementación, capacitación, soporte técnico, consultoría SQL Server e infraestructura empresarial en León y el Bajío.
 
 ## Sitio principal
 
@@ -22,3 +22,36 @@ MIDA ofrece soluciones CONTPAQi, consultoría TI, soporte, SQL, servidores, infr
 - [Optimización SQL](https://mida.mx/optimizacion-sql)
 - [Pólizas de soporte TI](https://mida.mx/polizas-soporte-ti)
 - [Cursos CONTPAQi](https://mida.mx/cursos-contpaqi)
+
+## Catálogo de software CONTPAQi
+
+- [CONTPAQi Tesorería®](https://mida.mx/contpaqi-tesoreria): Implementación, capacitación y soporte de CONTPAQi Tesorería para controlar la operación financiera de tu empresa con acompañamiento MIDA.
+- [CONTPAQi Comercial Start®](https://mida.mx/contpaqi-comercial-start): Licenciamiento, implementación, capacitación y soporte de CONTPAQi Comercial Start para pequeñas empresas con acompañamiento MIDA.
+- [CONTPAQi Bancos®](https://mida.mx/contpaqi-bancos): Implementación, capacitación y soporte de CONTPAQi Bancos para controlar flujo de efectivo, conciliaciones y movimientos bancarios.
+- [CONTPAQi XML en línea+®](https://mida.mx/contpaqi-xml-en-linea): Implementación y soporte de CONTPAQi XML en línea+ para descargar, organizar y validar CFDI emitidos y recibidos con acompañamiento MIDA.
+- [CONTPAQi Optimiza®](https://mida.mx/contpaqi-optimiza): Implementación, capacitación y soporte de CONTPAQi Optimiza para despachos contables que buscan centralizar clientes, tareas y obligaciones fiscales.
+- [CONTPAQi Anticipa®](https://mida.mx/contpaqi-anticipa): Implementación, capacitación y soporte de CONTPAQi Anticipa para análisis fiscal, conciliación de información y prevención de riesgos.
+- [CONTPAQi Comercial Premium®](https://mida.mx/contpaqi-comercial-premium): Licenciamiento, implementación, capacitación y soporte de CONTPAQi Comercial Premium para ventas, compras, inventarios y facturación.
+- [CONTPAQi CFDI Facturación en Línea+®](https://mida.mx/contpaqi-cfdi-facturacion-en-linea): Licenciamiento, configuración y soporte de CONTPAQi CFDI Facturación en Línea+ para emitir comprobantes fiscales desde internet.
+- [CONTPAQi Vende®](https://mida.mx/contpaqi-vende): Implementación, capacitación y soporte de CONTPAQi Vende para ventas, compras, inventarios, facturación y cobranza en la nube.
+- [CONTPAQi Colabora®](https://mida.mx/contpaqi-colabora): Asistencia, comunicación y autoservicio de colaboradores con CONTPAQi Colabora®.
+- [CONTPAQi Evalúa®](https://mida.mx/contpaqi-evalua): Evaluación de riesgos psicosociales y apoyo al cumplimiento de NOM-035 con CONTPAQi Evalúa®.
+- [CONTPAQi Kursa®](https://mida.mx/contpaqi-kursa): Plataforma de capacitación en línea sobre sistemas y temas fiscales con CONTPAQi Kursa®.
+- [CONTPAQi Respaldos®](https://mida.mx/contpaqi-respaldos): Almacenamiento y respaldo en la nube para información empresarial con CONTPAQi Respaldos®.
+- [CONTPAQi Escritorio Virtual®](https://mida.mx/contpaqi-escritorio-virtual): Acceso remoto a sistemas CONTPAQi® desde la nube con CONTPAQi Escritorio Virtual®.
+- [CONTPAQi® Contabilidad](https://mida.mx/contpaqi-contabilidad): Implementación y soporte de CONTPAQi® Contabilidad para empresas y despachos.
+- [CONTPAQi® Nóminas](https://mida.mx/contpaqi-nominas): Implementación, capacitación y soporte de CONTPAQi® Nóminas para empresas.
+- [CONTPAQi® Comercial Pro](https://mida.mx/contpaqi-comercial-pro): Implementación y soporte de CONTPAQi® Comercial Pro para inventarios, compras y ventas.
+- [CONTPAQi® Factura Electrónica](https://mida.mx/contpaqi-factura-electronica): Implementación y soporte de CONTPAQi® Factura Electrónica para emisión y administración de CFDI.
+- [CONTPAQi® Personia](https://mida.mx/contpaqi-personia): Asesoría e implementación de CONTPAQi® Personia para gestión de capital humano.
+
+## Recursos públicos
+
+- [Blog](https://mida.mx/blog): guías y artículos sobre tecnología empresarial y CONTPAQi.
+- [Certificaciones](https://mida.mx/certificaciones): información publicada sobre certificaciones.
+- [Casos de éxito](https://mida.mx/casos-de-exito): experiencias publicadas de clientes.
+- [Promociones](https://mida.mx/promociones): consultar condiciones y vigencia.
+
+## Cotizaciones y soporte
+
+Para adquirir o renovar licencias, indicar el sistema, número de usuarios y tipo de licenciamiento. Para soporte, indicar sistema, versión y mensaje de error. Consultar precios y disponibilidad vigentes con MIDA. CONTPAQi es el fabricante del software; MIDA proporciona asesoría y servicios como distribuidor.
