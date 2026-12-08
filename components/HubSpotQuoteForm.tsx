@@ -37,30 +37,6 @@ export default function HubSpotQuoteForm({ product, source = "hubspot_quote" }: 
   }, [product, source]);
 
   useEffect(() => {
-    const section = sectionRef.current;
-    if (!section || shouldLoad) return;
-
-    if (!("IntersectionObserver" in window)) {
-      setShouldLoad(true);
-      setStatus("loading");
-      return;
-    }
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) return;
-        setShouldLoad(true);
-        setStatus("loading");
-        observer.disconnect();
-      },
-      { rootMargin: "800px 0px" },
-    );
-
-    observer.observe(section);
-    return () => observer.disconnect();
-  }, [shouldLoad]);
-
-  useEffect(() => {
     if (status !== "loading") return;
 
     const timeout = window.setTimeout(() => {
@@ -136,6 +112,13 @@ export default function HubSpotQuoteForm({ product, source = "hubspot_quote" }: 
           <h2 className="mt-3 text-3xl md:text-4xl font-black text-mida-deep">Solicita tu cotización</h2>
         </div>
 
+        {!shouldLoad && (
+          <div className="rounded-2xl border border-gray-200 bg-gray-50 p-6 text-center">
+            <p className="text-sm text-gray-600">El formulario externo de HubSpot puede utilizar tecnologías propias de seguimiento. Puedes cargarlo voluntariamente o utilizar nuestro formulario de contacto sin cargar HubSpot.</p>
+            <button type="button" onClick={() => { setShouldLoad(true); setStatus("loading"); }} className="mt-4 rounded-xl bg-mida-primary px-6 py-3 text-sm font-bold text-white">Cargar formulario de HubSpot</button>
+            <a className="mt-4 block text-sm font-semibold text-mida-primary underline" href={`/contacto?interes=${encodeURIComponent(product)}&accion=cotizacion`}>Usar formulario de contacto</a>
+          </div>
+        )}
         <div id={targetId} className={status === "ready" ? "min-h-[560px]" : "min-h-[1px]"} />
         <p className="mt-5 text-center text-xs leading-5 text-gray-500">
           Al enviar este formulario, tus datos serán tratados para atender tu solicitud de cotización y dar seguimiento comercial. Consulta nuestro{" "}
