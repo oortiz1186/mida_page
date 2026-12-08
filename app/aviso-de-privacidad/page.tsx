@@ -17,7 +17,7 @@ export default function AvisoPrivacidadPage() {
         <article className="mx-auto max-w-4xl px-6 py-12 md:py-16">
           <p className="text-sm font-bold uppercase tracking-wider text-mida-primary">Protección de datos personales</p>
           <h1 className="mt-3 text-4xl font-black text-mida-deep md:text-5xl">Aviso de Privacidad Integral</h1>
-          <p className="mt-5 text-slate-600">Última actualización: 28 de septiembre de 2026.</p>
+          <p className="mt-5 text-slate-600">Última actualización: 8 de diciembre de 2026.</p>
 
           <div className="mt-10 space-y-8 text-[16px] leading-7 text-slate-700">
             <section>
@@ -40,13 +40,13 @@ export default function AvisoPrivacidadPage() {
 
             <section>
               <h2 className="text-2xl font-bold text-mida-deep">4. Proveedores tecnológicos y transferencias</h2>
-              <p className="mt-3">Para operar el sitio y atender solicitudes utilizamos proveedores tecnológicos que pueden procesar información por cuenta de MIDA, incluyendo servicios de formularios, CRM, seguridad, analítica, alojamiento e infraestructura. Entre los servicios actualmente integrados al sitio se encuentran HubSpot, Formspree, Google reCAPTCHA y Google Analytics.</p>
+              <p className="mt-3">Para operar el sitio y atender solicitudes utilizamos proveedores tecnológicos que pueden procesar información por cuenta de MIDA, incluyendo servicios de formularios, CRM, seguridad, analítica, alojamiento e infraestructura. Entre los servicios actualmente integrados al sitio se encuentran HubSpot, Formspree, Google reCAPTCHA, Google Analytics y Meta Pixel.</p>
               <p className="mt-3">Cuando una transferencia de datos personales requiera tu consentimiento conforme a la legislación aplicable, éste será solicitado antes de realizarla. No vendemos tus datos personales.</p>
             </section>
 
             <section>
               <h2 className="text-2xl font-bold text-mida-deep">5. Tecnologías de seguimiento</h2>
-              <p className="mt-3">El sitio puede utilizar cookies y tecnologías similares necesarias para su funcionamiento, seguridad, medición y analítica. Algunos proveedores externos también pueden generar identificadores técnicos al cargar sus servicios. La disponibilidad y duración de estas tecnologías depende del servicio utilizado y de la configuración de tu navegador.</p>
+              <p className="mt-3">El sitio utiliza tecnologías necesarias para su funcionamiento y seguridad. Google Analytics permite medir visitas y Meta Pixel permite medir campañas publicitarias; estos rastreadores se cargan únicamente cuando autorizas su categoría. Puedes aceptar todas, rechazar las opcionales o elegir categorías. Guardamos tu elección en el almacenamiento local del navegador durante 180 días. Puedes modificarla o retirarla mediante el enlace Preferencias de cookies del pie de página. Los proveedores de formularios y otros contenidos externos pueden utilizar identificadores propios; puedes consultar sus avisos y controlar su almacenamiento desde tu navegador. Retirar el consentimiento no elimina información previamente tratada.</p>
             </section>
 
             <section>
