@@ -1,4 +1,6 @@
 "use client";
+import "../lib/analytics";
+import { infoEmpresa } from "./config/empresa";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { readConsent, saveConsent, consentEvent, consentKey, type Consent } from "../lib/cookieConsent";
@@ -29,6 +31,8 @@ export default function CookieConsent() {
   function save(a: boolean, m: boolean) {
     try {
       saveConsent(a, m);
+      Object.assign(window, { ["ga-disable-" + infoEmpresa.googleAnalyticsId]: !a });
+      if (!m) window.fbq?.("consent", "revoke");
       // Reload to unload previously authorized third-party scripts on revocation.
       window.location.reload();
     } catch { setError(true); }
