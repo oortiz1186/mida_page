@@ -11,6 +11,16 @@ export function readConsent(): Consent | null {
 export function saveConsent(analytics: boolean, marketing: boolean) {
   const value = { analytics, marketing, expires: Date.now() + 180 * 86400000 };
   localStorage.setItem(consentKey, JSON.stringify(value));
+  if (!analytics || !marketing) {
+    for (const entry of document.cookie.split(';')) {
+      const name = entry.split('=')[0].trim();
+      if ((!analytics && /^(_ga(?:_|$)|_gid$|_gat(?:_|$))/.test(name)) || (!marketing && /^(_fbp|_fbc)$/.test(name))) {
+        for (const domain of ['', '; Domain=' + location.hostname, '; Domain=.mida.mx']) {
+          document.cookie = name + '=; Max-Age=0; Path=/' + domain;
+        }
+      }
+    }
+  }
   return value;
 }
 export function allows(category: "analytics" | "marketing") {
