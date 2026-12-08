@@ -1,5 +1,6 @@
 "use client";
 
+import { allows } from "../lib/cookieConsent";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 
@@ -12,7 +13,7 @@ export default function MetaPageTracker() {
   useEffect(() => {
     if (previousPath.current === pathname) return;
     previousPath.current = pathname;
-    if (typeof window.fbq === "function") {
+    if (allows("marketing") && typeof window.fbq === "function") {
       window.fbq("track", "PageView");
     }
   }, [pathname]);
