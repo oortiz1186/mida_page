@@ -1,3 +1,4 @@
+import ExternalVideo from "../../components/ExternalVideo";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Image from "next/image";
@@ -134,15 +135,7 @@ export default async function SeoLanding({ params }: { params: Promise<{ slug: s
               <p className="mt-4 text-gray-600">Conoce la solución a través del contenido oficial de CONTPAQi®.</p>
             </div>
             <div className="mt-10 aspect-video rounded-[2rem] overflow-hidden shadow-2xl bg-black ring-1 ring-black/5">
-              <iframe
-                className="w-full h-full"
-                src={`https://www.youtube-nocookie.com/embed/${page.youtubeVideoId}`}
-                title={`Video oficial de ${page.h1}`}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerPolicy="strict-origin-when-cross-origin"
-                allowFullScreen
-                loading="lazy"
-              />
+              <ExternalVideo videoId={page.youtubeVideoId} title={`Video oficial de ${page.h1}`} />
             </div>
           </div>
         </section>
